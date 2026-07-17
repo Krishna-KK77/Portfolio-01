@@ -1,0 +1,514 @@
+*{
+    margin: 0;
+    color: white;
+    background-color: black;
+    scroll-behavior: smooth;
+
+}
+
+
+.nav-bar{
+    height: 100px;
+    width: 90%;
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-bottom: 0px solid rgba(255,255,255 ,0.25) ;
+    box-shadow: 0 0 20px #d4af37;
+    border-radius: 10px;
+    margin-top: 3%;
+    margin-left: 5%;
+    background-image: url(pexels-joaquinrr-30850090.jpg);
+    background-size: cover;
+
+}
+
+.nav-logo{
+    width: 40%;
+    background-color: transparent;
+}
+
+.nav-logo p{
+    color: #d4af37;
+    letter-spacing: 4px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    font-family: "Cinzel",sans-serif;
+    padding-left: 50px;
+    text-transform: uppercase;
+    background-color: transparent;
+    
+}
+.nav-content{
+    width: 60%;
+    background-color: transparent;
+}
+
+.nav-content a{
+    text-decoration: none;
+    margin-left: 40px;
+    font-size: 1rem;
+    font-family: "Poppins",sans-serif;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.75);
+    background-color: transparent;
+
+}
+.nav-content a:hover{
+    transition: all 0.1s ease-in-out;
+    border-bottom: 2px solid #d4af37;
+}
+
+.hero-image{
+    justify-content: space-evenly;
+    margin-left: 2%;
+    margin-top: 50px;
+    background-image: url(ChatGPT\ Image\ Jun\ 25\,\ 2026\,\ 08_07_26\ AM.png);
+    height: 850px;
+    width: 96%;
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0  0  20px #d4af37;
+
+}
+.main-heading {
+    padding-top: 80px;
+    padding-left: 40px;
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.90);
+    font-size: 4rem;
+    font-family: "Poppins",sans-serif;
+    letter-spacing: 2px;
+    
+}
+.main-heading span{
+    color: white;
+    font-family: "Montserrat",sans-serif;
+    letter-spacing: 2px;
+    background-color: transparent;
+}
+.hover-swap {
+  display: inline-block;
+  position: relative;
+  color: #FFFFFF; 
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.hover-swap:hover {
+  color: transparent;
+}
+
+.hover-swap::after {
+  content: attr(data-hover); 
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  color: #d4af37; 
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none; 
+  white-space: nowrap;
+  
+}
+
+.hover-swap:hover::after {
+  opacity: 1;
+}
+.sub-heading {
+    background-color: transparent;
+    font-size: 1.7rem;
+    margin-top: 40px;
+    padding-left: 40px;
+    font-family: "Inter",sans-serif;
+    color: rgba(212,175,55,0.80);
+
+
+}
+.hero-about{
+     margin-top: 20px;
+    padding-left: 40px;
+    background-color: transparent;
+
+}
+.hero-about pre{
+    background-color: transparent;
+    font-family: "Inter",sans-serif;
+    font-family: 500;
+    font-family: 1rem;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.80);
+}
+
+.hero-buttons{
+    background-color: transparent;
+    margin-top: 190px;
+    padding-left: 40px;
+}
+.hero-buttons button{
+    height: 70px;
+    margin-right: 40px;
+    width: 200px;
+    border-radius: 5px;
+    background-color: #b89407;
+    border: 0px solid ;
+
+}
+.hero-buttons a{
+    background-color: #b89407;
+    text-decoration:none ;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: rgba(0,0,0 ,0.9);
+
+}
+.button1:hover{
+    transform: translateY(2px);
+}
+.button-1{
+    transform: translateY(2px);
+}
+
+#button-two{
+    background-color:rgba(212,175,55, 0.08);
+    text-decoration:none ;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: rgba(0,0,0 ,0.9);
+    border: 1px solid #d4af37;
+}
+
+#button-2{
+    background-color:rgba(212,175,55, 0.0) ;
+    color: #d4af37;
+}
+
+#button-two:hover{
+    transform: translateY(2px);
+}
+
+.box-aboutme{
+    margin-top: 40px;
+    margin-left: 2%;
+    height: 550px;
+    width: 96%;
+    border-radius: 10px;
+    box-shadow: 0 0  20px #d4af37;
+    background-color: #0c0c0c;
+    background-image: url(pexels-joaquinrr-30850090.jpg);
+    background-size: cover;
+
+}
+.about-heading{
+    background-color: transparent;
+    padding-top: 30px;
+    text-align: center;
+    height: 70px;
+    font-size: 60px;
+    font-family: 'Orbitron','Trebuchet MS', sans-serif;
+    font-weight: 600;
+    color: rgba(255,255,255,0.70);
+}
+
+.about-box1 {
+    height: 400px;
+    width: 40%;
+    background-color: transparent ;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08) ;
+    margin-left: 5%;
+    margin-top: 30px;
+}
+
+
+.about-box1 h2{
+    font-size: 2rem;
+    background-color: transparent;
+    text-align: center;
+    margin-top: 25px;
+    font-family: "Inter",sans-serif;
+    letter-spacing: 2px;
+    color: #d4af37;
+
+}
+
+.para1{
+    background-color: transparent;
+    font-family: "Inter",cursive;
+    letter-spacing: 1px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 25px;
+    font-size: 1.1rem;
+
+}
+
+.para2{
+    background-color: transparent;
+    font-family: "Inter",cursive;
+    letter-spacing: 1px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 25px;
+    font-size: 1.1rem;
+
+}
+.about-box2 h2{
+    font-size: 2rem;
+    background-color: transparent;
+    text-align: center;
+    margin-top: 25px;
+    font-family: "Inter",sans-serif;
+    letter-spacing: 2px;
+    color: #d4af37;
+
+}
+.about-box2{
+    height: 400px;
+    width: 40%;
+    background-color: #0c0c0c;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08) ;
+    margin-left: 5%;
+    margin-top: 30px;
+}
+.about-box2 {
+    background-color: transparent;
+    font-family: "Inter",cursive;
+    letter-spacing: 2px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 25px;
+    font-size: 1.1rem;
+}
+
+.boxes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+.about-box2 li{
+    background-color: transparent;
+}
+
+.para-tech{
+    margin-top: 20px;
+    padding-top: 10px;
+    background-color: transparent;
+
+}
+.para-tech p{
+    background-color: transparent;
+    margin-top: 8px;
+
+
+}
+
+
+
+
+/* Project section */
+
+
+.project-box{
+    margin-top: 40px;
+    margin-left: 2%;
+    height: 1000px;
+    width: 96%;
+    border-radius: 10px;
+    box-shadow: 0 0  20px #d4af37;
+    background-color: #0c0c0c;
+    background-image: url(pexels-joaquinrr-30850090.jpg);
+    background-size: cover;
+
+}
+.project-heading{
+    background-color: transparent;
+    padding-top: 30px;
+    text-align: center;
+    height: 70px;
+    font-size: 60px;
+    font-family: 'Orbitron','Trebuchet MS', sans-serif;
+    font-weight: 600;
+    color: rgba(255,255,255,0.70);
+}
+
+.project-box1{
+    height: 400px;
+    width: 88%;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08) ;
+    margin-left: 5%;
+    margin-top: 30px;
+    background-color: transparent;
+    font-family: "Inter",cursive;
+    letter-spacing: 2px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 25px;
+    font-size: 1.1rem;
+    display: flex;
+}
+.project-box2{
+     height: 400px;
+    width: 88%;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08) ;
+    margin-left: 5%;
+    margin-top: 30px;
+    background-color: transparent;
+    font-family: "Inter",cursive;
+    letter-spacing: 2px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 25px;
+    font-size: 1.1rem;
+    display: flex;
+
+}
+.project-boxes{
+    background-color: transparent;
+    display: block;
+    
+}
+
+.project-boxes a{
+    display: inline-block;
+    text-decoration: none;
+    width: 100%;
+    background-color: transparent;
+
+
+}
+
+.project-box1 img{
+    height: 350px;
+    width: 50%;
+    background-size: cover;
+    padding-top: 26px;
+    padding-left: 10px;
+    background-color: transparent;
+}
+
+.project-content-box1{
+    background-color: transparent;
+}
+.project-content-box1 h3{
+    font-family: "Poppins",sans-serif;
+    background-color: transparent;
+    color: #d4af37;
+    font-size: 1.7rem;
+    font-weight: 700;
+    padding-top: 60px;
+    padding-left: 20px;
+
+}
+
+.project-content-box1 p{
+    background-color: transparent;
+    padding-top: 30px;
+    padding-left: 20px;
+}
+
+.project-box1:hover{
+    transition: all 0.3s ease; 
+    translate: calc(-5px);
+}
+
+
+
+.project-box2 img{
+    height: 350px;
+    width: 50%;
+    background-size: cover;
+    padding-top: 26px;
+    padding-left: 10px;
+    background-color: transparent;
+}
+
+.project-content-box2{
+    background-color: transparent;
+}
+.project-content-box2 h3{
+    font-family: "Poppins",sans-serif;
+    background-color: transparent;
+    color: #d4af37;
+    font-size: 1.7rem;
+    font-weight: 700;
+    padding-top: 60px;
+    padding-left: 20px;
+
+}
+
+.project-content-box2 p{
+    background-color: transparent;
+    padding-top: 30px;
+    padding-left: 20px;
+}
+
+.project-box2:hover{
+    transition: all 0.3s ease; 
+    translate: calc(-5px);
+}
+
+
+/* Footer content */
+
+
+
+
+.footer-logo{
+
+     color: #d4af37;
+    letter-spacing: 4px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    font-family: "Cinzel",sans-serif;
+    padding-left: 50px;
+    text-transform: uppercase;
+}
+
+.footer1{
+    height: 80px;
+    background-color: black;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.footer1 a{
+    text-decoration: none;
+    font-size: 1.5rem;
+    display: inline;
+    text-align: center;
+    margin-left: 20px;
+    letter-spacing: 1px;
+    font-family: "Inter",sans-serif;
+}
+
+.footer1 i{
+    font-size: 2rem;
+}
+
+.footer2{
+    height: 30px;
+    padding-bottom: 10px;
+    background-color: black;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
